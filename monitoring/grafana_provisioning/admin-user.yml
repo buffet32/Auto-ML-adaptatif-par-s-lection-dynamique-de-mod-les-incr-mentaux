@@ -1,0 +1,7 @@
+apiVersion: 1
+
+admins:
+  - name: admin
+    orgId: 1
+    orgRole: Admin
+    isGrafanaAdmin: true

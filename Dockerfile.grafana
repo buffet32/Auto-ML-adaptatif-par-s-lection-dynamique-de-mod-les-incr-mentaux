@@ -1,0 +1,7 @@
+FROM grafana/grafana:latest
+
+USER root
+COPY --chown=grafana:grafana monitoring/grafana_provisioning /etc/grafana/provisioning
+RUN mkdir -p /etc/grafana/dashboards
+COPY --chown=grafana:grafana monitoring/grafana_dashboard.json /etc/grafana/dashboards/auto_ml_dashboard.json
+USER grafana

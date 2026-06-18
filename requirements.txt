@@ -1,0 +1,13 @@
+pandas==2.2.3
+numpy==1.26.4
+river==0.22.0
+fastapi==0.115.0
+uvicorn==0.30.6
+streamlit==1.39.0
+prometheus-client==0.21.0
+psutil==6.0.0
+scikit-learn==1.5.2
+python-multipart==0.0.12
+optuna==3.1.1
+seaborn==0.13.0
+matplotlib==3.8.0
